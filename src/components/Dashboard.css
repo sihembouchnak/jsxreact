@@ -1,0 +1,252 @@
+.dashboard-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  min-height: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.header-content {
+  position: relative;
+  z-index: 1;
+}
+
+.back-button {
+  margin-top: -10px;
+}
+
+.back-link {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.back-link:hover {
+  color: white;
+  transform: translateX(-5px);
+}
+
+.header-info {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+.dashboard-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+  letter-spacing: -1px;
+}
+
+.user-name {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  opacity: 0.95;
+}
+
+.role-badge {
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Community Section */
+.community-section {
+  animation: slideInRight 0.6s ease-out;
+}
+
+.community-text {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+  opacity: 0.95;
+  font-weight: 500;
+}
+
+.user-avatars {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: -10px;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+  margin-left: -15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.avatar:hover {
+  transform: translateY(-8px);
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.avatar:first-child {
+  margin-left: 0;
+}
+
+.avatar-1 {
+  background-color: rgba(255, 107, 107, 0.3);
+}
+
+.avatar-2 {
+  background-color: rgba(107, 160, 255, 0.3);
+}
+
+.avatar-3 {
+  background-color: rgba(255, 162, 107, 0.3);
+}
+
+.avatar-4 {
+  background-color: rgba(107, 255, 160, 0.3);
+}
+
+.avatar-more {
+  margin-left: 20px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.9);
+  animation: rotate 3s linear infinite;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes rotate {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+/* Project Section */
+.project-section {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 30px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  margin-top: 40px;
+  animation: fadeInUp 0.8s ease-out 0.3s both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.project-info {
+  color: white;
+}
+
+.project-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+.project-subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.status-badge {
+  margin-right: 12px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background-color: rgba(40, 167, 69, 0.7) !important;
+  border: 1px solid rgba(40, 167, 69, 0.9);
+  font-weight: 600;
+}
+
+.deadline {
+  font-size: 0.95rem;
+  opacity: 0.8;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .dashboard-title {
+    font-size: 2.2rem;
+  }
+
+  .user-name {
+    font-size: 1.3rem;
+  }
+
+  .user-avatars {
+    justify-content: flex-start;
+    margin-top: 20px;
+  }
+
+  .project-section {
+    margin-top: 30px;
+  }
+
+  .project-title {
+    font-size: 1.3rem;
+  }
+
+  .community-section {
+    text-align: left;
+  }
+
+  .community-text {
+    margin-bottom: 12px;
+  }
+
+  .avatar {
+    width: 45px;
+    height: 45px;
+    font-size: 1.2rem;
+  }
+}
